@@ -7,7 +7,7 @@ cask "foundry" do
   desc "Fully GPU-accelerated video editor (Metal + VideoToolbox, local Whisper subtitles)"
   homepage "https://github.com/fintermxyz/foundry"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "Foundry.app"
