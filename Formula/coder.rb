@@ -1,5 +1,5 @@
 class Coder < Formula
-  desc "Terminal AI coding agent for any local or cloud model (LM Studio, Ollama, Anthropic, OpenAI)"
+  desc "Terminal AI coding agent for local or cloud models"
   homepage "https://github.com/fintermxyz/coder"
   url "https://github.com/fintermxyz/coder/archive/refs/tags/v0.1.0.tar.gz"
   version "0.1.0"
