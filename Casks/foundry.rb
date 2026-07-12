@@ -4,7 +4,7 @@ cask "foundry" do
 
   url "https://github.com/fintermxyz/foundry-releases/releases/download/v#{version}/Foundry-#{version}-arm64.zip"
   name "Foundry"
-  desc "Fully GPU-accelerated video editor (Metal + VideoToolbox, local Whisper subtitles)"
+  desc "GPU-accelerated video editor (Metal, VideoToolbox, local Whisper subtitles)"
   homepage "https://github.com/fintermxyz/foundry"
 
   depends_on macos: :sonoma
@@ -12,7 +12,5 @@ cask "foundry" do
 
   app "Foundry.app"
 
-  zap trash: [
-    "~/Library/Application Support/Foundry",
-  ]
+  zap trash: "~/Library/Application Support/Foundry"
 end
